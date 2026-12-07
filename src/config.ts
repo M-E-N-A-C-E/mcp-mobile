@@ -58,3 +58,10 @@ if (HTTP_MODE) {
     `[Config] --http mode enabled. MCP Streamable HTTP transport on port ${MCP_PORT}.`,
   );
 }
+
+
+// ── DeepSeek config (Mapped to Custom AI for compatibility) ──
+export const DEEPSEEK_API_KEY = CUSTOM_AI_API_KEY;
+export const DEEPSEEK_BASE_URL = CUSTOM_AI_BASE_URL;
+export const DEEPSEEK_MODEL = CUSTOM_AI_MODEL;
+export const DEEPSEEK_MAX_TOKENS = CUSTOM_AI_MAX_TOKENS;
